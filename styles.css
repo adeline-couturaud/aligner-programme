@@ -372,3 +372,22 @@ details[open]>summary.disclosure-trigger{margin-bottom:16px;background:#f3f7f4;b
 .home-promise h1{position:relative;display:inline-block;padding-bottom:10px}
 .home-promise h1::after{content:'';position:absolute;left:0;bottom:0;width:120px;height:6px;border-radius:6px;background:var(--orange);transform:rotate(-1.5deg)}
 .bilan-closing p{font-family:var(--script);font-style:normal;font-size:1.45rem;line-height:1.5}
+
+/* Mini-test de style, jour 8 (2026-12-10) */
+.mini-test .mt-q{border:0;margin:0 0 18px;padding:0}
+.mini-test legend{font-family:'Libre Baskerville',Georgia,serif;color:var(--berry);font-size:1.02rem;margin-bottom:10px;line-height:1.4}
+.mt-opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.mt-opt{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--powder);border-radius:14px;padding:10px 14px;cursor:pointer;line-height:1.4}
+.mt-opt:has(input:checked){border-color:var(--berry);background:var(--powder)}
+.mt-opt input{accent-color:var(--berry);flex:none}
+.mt-opt span{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mt-sw{display:inline-flex;gap:3px;flex:none}
+.mt-sw i{display:inline-block;width:16px;height:16px;border-radius:50%;border:1px solid rgba(0,0,0,.12)}
+.mt-result{margin-top:10px;padding:22px;border-radius:18px;background:var(--cream);border:1.5px solid var(--powder)}
+.mt-result .mt-sw i{width:26px;height:26px}
+.mt-mot{font-family:var(--script);font-size:2.6rem;color:var(--berry);line-height:1.1;margin:10px 0 4px}
+.mt-name{font-family:'Libre Baskerville',Georgia,serif;color:var(--green);font-size:1.1rem;margin:0 0 4px}
+.mt-mots{font-style:italic;margin:0 0 10px}
+.mt-progress{margin-top:6px}
+.mt-questions>summary{cursor:pointer;font-weight:700;color:var(--green);margin:6px 0 14px}
+.mt-result .mt-sw{margin:4px 0 10px}
